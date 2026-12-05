@@ -1,0 +1,39 @@
+/*
+ * Kornika — Block Editor Styles
+ * Mirrors the front-end typography and card styles for the block editor.
+ */
+
+body {
+  font-family: "Noto Serif Bengali", "Noto Serif", Georgia, serif;
+  font-size: 1.2rem;
+  line-height: 1.95;
+  color: #13212C;
+  background-color: #FFFBF4;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Anek Bangla", "Noto Sans Bengali", system-ui, sans-serif;
+  font-weight: 800;
+  color: #13212C;
+}
+
+a {
+  color: #12304A;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+blockquote {
+  border-left: 4px solid #2DAAE2;
+  padding: 0.75rem 1.25rem;
+  margin: 1.5em 0;
+  background: #DDF1FA;
+  border-radius: 0 0.5rem 0.5rem 0;
+  font-style: italic;
+}
+
+.wp-block-image img {
+  border-radius: 1rem;
+  border: 2px solid #13212C;
+  box-shadow: 4px 4px 0 #13212C;
+}

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBF4"/>
+      <stop offset="100%" stop-color="#FBEBD8"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#13212C"/>
+    </filter>
+  </defs>
+
+  <!-- Background Card -->
+  <rect x="20" y="20" width="560" height="410" rx="20" fill="url(#panelGrad)" stroke="#13212C" stroke-width="2.5" filter="url(#cardShadow)"/>
+
+  <!-- Decorative geometric background elements -->
+  <circle cx="450" cy="140" r="85" fill="#DDF1FA" opacity="0.6"/>
+  <circle cx="150" cy="310" r="70" fill="#FBEBD8" stroke="#E8DCCB" stroke-width="2"/>
+  <circle cx="480" cy="320" r="45" fill="#EFC08D" opacity="0.35"/>
+
+  <!-- Open Book Illustration -->
+  <g transform="translate(140, 105)">
+    <!-- Book cover/base -->
+    <path d="M 10 170 Q 160 145 310 170 L 310 80 Q 160 55 10 80 Z" fill="#13212C" opacity="0.15"/>
+    <!-- Left page -->
+    <path d="M 15 160 Q 155 135 155 45 Q 15 65 15 160 Z" fill="#FFFFFF" stroke="#13212C" stroke-width="2.5"/>
+    <!-- Right page -->
+    <path d="M 305 160 Q 165 135 165 45 Q 305 65 305 160 Z" fill="#FFFBF4" stroke="#13212C" stroke-width="2.5"/>
+    <!-- Book spine -->
+    <path d="M 155 45 Q 160 48 165 45 L 165 138 Q 160 141 155 138 Z" fill="#CB1B32"/>
+
+    <!-- Left page lines (prose) -->
+    <line x1="38" y1="80" x2="135" y2="70" stroke="#4D5A63" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="38" y1="98" x2="135" y2="88" stroke="#4D5A63" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="38" y1="116" x2="120" y2="106" stroke="#4D5A63" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="38" y1="134" x2="105" y2="126" stroke="#4D5A63" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Right page lines -->
+    <line x1="185" y1="70" x2="282" y2="80" stroke="#4D5A63" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="185" y1="88" x2="282" y2="98" stroke="#4D5A63" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="185" y1="106" x2="265" y2="116" stroke="#4D5A63" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="185" y1="124" x2="245" y2="132" stroke="#4D5A63" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Large decorative Bengali letter 'ক' (Kornika mark) -->
+  <text x="440" y="275" font-family="'Anek Bangla', 'Noto Serif Bengali', sans-serif" font-size="120" font-weight="800" fill="#2DAAE2" opacity="0.25">ক</text>
+
+  <!-- Stylized Fountain Pen / Quill -->
+  <g transform="translate(105, 125) rotate(-35)">
+    <!-- Pen barrel -->
+    <rect x="0" y="0" width="16" height="110" rx="3" fill="#13212C"/>
+    <rect x="0" y="100" width="16" height="12" fill="#E39A6A"/>
+    <!-- Nib -->
+    <polygon points="0,112 16,112 8,136" fill="#CB1B32"/>
+    <line x1="8" y1="112" x2="8" y2="130" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+
+  <!-- Ink droplet -->
+  <circle cx="168" cy="272" r="5" fill="#CB1B32"/>
+  <circle cx="178" cy="282" r="3" fill="#CB1B32"/>
+
+  <!-- Badge at bottom -->
+  <g transform="translate(200, 345)">
+    <rect x="0" y="0" width="200" height="38" rx="19" fill="#13212C"/>
+    <text x="100" y="24" text-anchor="middle" font-family="'Anek Bangla', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">সাহিত্য ও শিল্পকলা</text>
+  </g>
+</svg>

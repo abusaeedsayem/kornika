@@ -1,0 +1,24 @@
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Dependencies & Build Artifacts
+node_modules/
+vendor/
+dist/
+build/
+*.zip
+*.log
+
+# Temporary & Scratch Files
+tmp/
+*.tmp
