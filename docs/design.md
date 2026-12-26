@@ -14,7 +14,7 @@
 | Red | `--color-red` | `#CB1B32` | Wordmark, kickers, eyebrows, CTA buttons |
 | Red Deep | `--color-red-deep` | `#B0162B` | Red button hover state |
 | Red Dark | `--color-red-dark` | `#7A1022` | Deep accent |
-| Pink | `--color-pink` | `#F08D90` | Dark-band kickers, ISSN accent, writer ring |
+| Pink | `--color-pink` | `#F08D90` | Dark-band kickers, writer ring |
 | Peach | `--color-peach` | `#EFC08D` | Warm accent |
 | Peach Light | `--color-peach-light` | `#FBEBD8` | Date strip, warm alternating bands |
 | Peach Deep | `--color-peach-deep` | `#E39A6A` | Secondary warm accent |

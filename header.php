@@ -62,13 +62,6 @@
 								<span class="site-branding__name-en">
 									<?php echo esc_html( get_theme_mod( 'kornika_site_name_en', 'KORNIKA' ) ); ?>
 								</span>
-								<?php
-								$issn = get_theme_mod( 'kornika_issn', 'ISSN 2583-9999' );
-								if ( $issn ) : ?>
-									<span class="site-branding__issn">
-										<?php echo esc_html( $issn ); ?>
-									</span>
-								<?php endif; ?>
 							</span>
 						</a>
 					<?php endif; ?>

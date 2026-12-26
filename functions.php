@@ -507,18 +507,6 @@ function kornika_customizer( $wp_customize ) {
 		'type'        => 'text',
 	) );
 
-	$wp_customize->add_setting( 'kornika_issn', array(
-		'default'           => 'ISSN 2583-9999',
-		'sanitize_callback' => 'sanitize_text_field',
-		'transport'         => 'postMessage',
-	) );
-	$wp_customize->add_control( 'kornika_issn', array(
-		'label'       => __( 'ISSN (Wordmark & Footer)', 'kornika' ),
-		'description' => __( 'Displayed in tiny red under the English name and in the footer.', 'kornika' ),
-		'section'     => 'kornika_labels',
-		'type'        => 'text',
-	) );
-
 	$wp_customize->add_setting( 'kornika_since_year', array(
 		'default'           => '২০২৪',
 		'sanitize_callback' => 'sanitize_text_field',

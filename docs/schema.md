@@ -31,7 +31,7 @@ Auto-seeded on activation via `inc/legal-pages.php`:
 ## 4. Theme Options (`wp_options` / `theme_mods_kornika`)
 - `kornika_color_{token}` (16 hex colors)
 - `kornika_hero_eyebrow`, `kornika_hero_headline`, `kornika_hero_intro`, `kornika_hero_btn_primary`, `kornika_hero_btn_secondary`
-- `kornika_site_name_en`, `kornika_issn`, `kornika_since_year`, `kornika_label_submit`, `kornika_label_signin`
+- `kornika_site_name_en`, `kornika_since_year`, `kornika_label_submit`, `kornika_label_signin`
 - `kornika_homepage_section_order` (comma-separated section IDs)
 - `kornika_show_{section}`, `kornika_kicker_{section}`, `kornika_heading_{section}`
 - `kornika_legal_pages_created` (`wp_options` flag `1` once `terms` and `privacy-policy` are seeded)

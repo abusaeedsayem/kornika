@@ -42,4 +42,4 @@
 - `kornika_hero_*` -> scoped to `.hero__eyebrow`, `.hero__headline`, `.hero__intro`, `.hero__actions .btn-primary`, `.hero__actions .btn-secondary`.
 - `kornika_label_submit` -> scoped to `.header-actions .btn-submit`.
 - `kornika_label_signin` -> scoped to `.header-actions__signin-label`.
-- `kornika_site_name_en` / `kornika_issn` -> scoped to `.site-branding__name-en`, `.site-branding__issn`, `.footer-issn`.
+- `kornika_site_name_en` -> scoped to `.site-branding__name-en`.

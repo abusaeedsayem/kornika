@@ -14,7 +14,7 @@ A warm, paper-inspired WordPress theme built for Bengali online literary magazin
 2. Activate **Kornika** in **WordPress Admin → Appearance → Themes**.
 3. On activation, the theme automatically seeds **ব্যবহারের শর্তাবলী** (`/terms`) and **গোপনীয়তা নীতি** (`/privacy-policy`) pages without sidebars.
 4. Set **Settings → Reading → Your homepage displays** to **Your latest posts** or a static page (WordPress automatically uses `front-page.php`).
-5. Configure colors, hero copy, ISSN, and homepage section order in **Appearance → Customize → Kornika Theme Options**.
+5. Configure colors, hero copy, and homepage section order in **Appearance → Customize → Kornika Theme Options**.
 
 ## Development & Verification
 ```bash

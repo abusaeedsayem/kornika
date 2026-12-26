@@ -12,12 +12,8 @@
 			</p>
 			<p class="footer-farewell__sub">
 				<?php
-				$issn       = get_theme_mod( 'kornika_issn', 'ISSN 2583-9999' );
 				$since_year = get_theme_mod( 'kornika_since_year', '২০২৪' );
 				$sub_parts  = array();
-				if ( $issn ) {
-					$sub_parts[] = '<span class="footer-issn">' . esc_html( $issn ) . '</span>';
-				}
 				if ( $since_year ) {
 					$sub_parts[] = sprintf( esc_html__( 'স্থাপিত %s', 'kornika' ), esc_html( $since_year ) );
 				}

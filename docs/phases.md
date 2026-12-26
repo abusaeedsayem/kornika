@@ -9,7 +9,7 @@
 
 ## Phase 2: Modular Homepage, Calendar & Legal Pages (Completed)
 - West Bengal Bengali solar calendar (`wp_date()`, 1 Boishakh = 15 April in 2026)
-- Hatpakha sky-blue hero panel, `Anek Bangla` wordmark with English caps & ISSN
+- Hatpakha sky-blue hero panel, `Anek Bangla` wordmark with English caps
 - `front-page.php` with 14 content sections + `আজকের খেলা` placeholder, dynamically ordered and toggleable via Customizer
 - `index.php` converted to plain blog index (no hero)
 - `single.php` centered `720px` reading layout (no sidebar) + reading toolbar & reactions

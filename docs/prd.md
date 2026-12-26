@@ -16,11 +16,11 @@ Bengali online literary magazines often suffer from cluttered news-portal layout
 5. As an **editor**, I want empty categories to display graceful Bengali placeholder content so the layout never breaks during initial setup.
 
 ## 4. MVP Feature Scope
-- **Header & Navigation**: Peach-light date strip (pure PHP Bengali date), red `Anek Bangla` wordmark + English caps subtitle + ISSN, 9-item Bengali primary nav, search overlay, sign-in link, red pill "লেখা পাঠান" CTA.
+- **Header & Navigation**: Peach-light date strip (pure PHP Bengali date), red `Anek Bangla` wordmark + English caps subtitle, 9-item Bengali primary nav, search overlay, sign-in link, red pill "লেখা পাঠান" CTA.
 - **Modular Homepage (`front-page.php`)**: 14 content sections + 1 games placeholder (`আজকের খেলা`), dynamically ordered via Customizer.
 - **Single Post & Legal Pages**: Centered single-column reading layout (`single.php`, `page-terms.php`, `page-privacy-policy.php`, `page-no-sidebar.php`) with no sidebar.
 - **Blog & Archives**: Plain blog index (`index.php`), category/tag/author archives (`archive.php`), search (`search.php`), 404 (`404.php`), and Bengali comments (`comments.php`).
-- **Footer**: Full-bleed navy block, giant sky-blue "আবার আসবেন" farewell, ISSN/since/free-publishing sub-line, 3 menu columns, and app-install bottom bar.
+- **Footer**: Full-bleed navy block, giant sky-blue "আবার আসবেন" farewell, since/free-publishing sub-line, 3 menu columns, and app-install bottom bar.
 
 ## 5. Out of Scope (Current Phase)
 - Interactive crossword/quiz engine in `আজকের খেলা` (reserved for Phase 3).

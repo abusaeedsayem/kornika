@@ -88,15 +88,4 @@
 		} );
 	} );
 
-	wp.customize( 'kornika_issn', function ( value ) {
-		value.bind( function ( newVal ) {
-			document.querySelectorAll( '.site-branding__issn' ).forEach( el => {
-				el.textContent = newVal;
-			} );
-			document.querySelectorAll( '.footer-issn' ).forEach( el => {
-				el.textContent = newVal;
-			} );
-		} );
-	} );
-
 } )( jQuery, wp );
