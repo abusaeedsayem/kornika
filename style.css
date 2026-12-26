@@ -2667,3 +2667,127 @@ body.night-mode .single-reaction-btn {
   .hero__headline { font-size: clamp(1.8rem, 8vw, 2.6rem) !important; }
 }
 
+
+/* =========================================================
+   MANUSCRIPT SUBMISSION PAGE (/submit)
+   ========================================================= */
+.submit-intro {
+  margin-bottom: 1.5rem;
+}
+
+.submit-notice {
+  border: var(--card-border);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.submit-notice--success {
+  background-color: var(--color-sky-tint);
+}
+
+.submit-notice--error {
+  background-color: var(--color-peach-light);
+}
+
+.submit-form {
+  padding: 1.75rem;
+}
+
+.submit-form:hover {
+  transform: none;
+  box-shadow: var(--card-shadow);
+}
+
+.submit-field {
+  margin-bottom: 1.25rem;
+}
+
+.submit-field label {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.submit-field input[type="text"],
+.submit-field input[type="email"],
+.submit-field select,
+.submit-field textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--color-navy);
+  background-color: var(--color-paper);
+  border: var(--card-border);
+  border-radius: 0.75rem;
+  outline: none;
+}
+
+.submit-field textarea {
+  resize: vertical;
+}
+
+.submit-field input:focus,
+.submit-field select:focus,
+.submit-field textarea:focus {
+  border-color: var(--color-sky-deep);
+  box-shadow: 3px 3px 0 var(--color-sky-deep);
+}
+
+.submit-hint {
+  font-size: 0.95rem;
+  color: var(--color-ink2);
+  margin-top: 0.4rem;
+}
+
+.submit-declaration {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.submit-declaration input[type="checkbox"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.35rem;
+  flex-shrink: 0;
+  accent-color: var(--color-red);
+}
+
+.submit-declaration label {
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
+.kornika-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.submit-form__button {
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0.8rem 2rem;
+}
+
+@media (max-width: 640px) {
+  .submit-form {
+    padding: 1.25rem;
+  }
+
+  .submit-form__button {
+    width: 100%;
+    justify-content: center;
+  }
+}

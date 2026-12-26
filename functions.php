@@ -20,6 +20,7 @@ define( 'KORNIKA_URI',     get_template_directory_uri() );
    ========================================================= */
 require_once KORNIKA_DIR . '/inc/nav-fallback.php';
 require_once KORNIKA_DIR . '/inc/legal-pages.php';
+require_once KORNIKA_DIR . '/inc/submissions.php';
 
 /* =========================================================
    THEME SETUP
@@ -577,6 +578,50 @@ function kornika_customizer( $wp_customize ) {
 		'section'     => 'kornika_newsletter',
 		'type'        => 'url',
 		'priority'    => 10,
+	) );
+
+	// ── SECTION: Submission Page ──────────────────────────────
+	$wp_customize->add_section( 'kornika_submission_page', array(
+		'title'    => __( 'লেখা পাঠান পৃষ্ঠা', 'kornika' ),
+		'panel'    => 'kornika_panel',
+		'priority' => 42,
+	) );
+
+	$wp_customize->add_setting( 'kornika_submit_heading', array(
+		'default'           => __( 'লেখা পাঠান', 'kornika' ),
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'kornika_submit_heading', array(
+		'label'    => __( 'পৃষ্ঠার শিরোনাম', 'kornika' ),
+		'section'  => 'kornika_submission_page',
+		'type'     => 'text',
+		'priority' => 10,
+	) );
+
+	$wp_customize->add_setting( 'kornika_submit_intro', array(
+		'default'           => __( 'কর্ণিকায় প্রকাশের জন্য আপনার মৌলিক, অপ্রকাশিত লেখা পাঠান। লেখা প্রকাশ সবসময় বিনামূল্যে। সম্পাদনা পরিষদ প্রয়োজনে বানান, ব্যাকরণ বা বিন্যাসগত পরিমার্জন করতে পারে।', 'kornika' ),
+		'sanitize_callback' => 'sanitize_textarea_field',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'kornika_submit_intro', array(
+		'label'    => __( 'ভূমিকা ও নির্দেশনা', 'kornika' ),
+		'section'  => 'kornika_submission_page',
+		'type'     => 'textarea',
+		'priority' => 20,
+	) );
+
+	$wp_customize->add_setting( 'kornika_submission_email', array(
+		'default'           => '',
+		'sanitize_callback' => 'sanitize_email',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'kornika_submission_email', array(
+		'label'       => __( 'পাণ্ডুলিপির বিজ্ঞপ্তি পাঠানোর ইমেইল', 'kornika' ),
+		'description' => __( 'খালি রাখলে সাইটের অ্যাডমিন ইমেইলে বিজ্ঞপ্তি যাবে।', 'kornika' ),
+		'section'     => 'kornika_submission_page',
+		'type'        => 'email',
+		'priority'    => 30,
 	) );
 
 	// ── SECTION: Article Page ─────────────────────────────────
