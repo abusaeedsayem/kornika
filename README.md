@@ -1,6 +1,6 @@
 # Kornika (কর্ণিকা) — WordPress Literary Magazine Theme
 
-A warm, paper-inspired WordPress theme built for Bengali online literary magazines (`কবিতা`, `গল্প`, `প্রবন্ধ`, `ভ্রমণ`, `সংখ্যা`, `ধারাবাহিক`, `খেলা`, `পাঠকের কলম`).
+A warm, paper-inspired WordPress theme built for Bengali online literary magazines (`কবিতা`, `গল্প`, `প্রবন্ধ`, `ভ্রমণ`, `সংখ্যা`, `ধারাবাহিক`, `পাঠকের কলম`).
 
 ## Features
 - **Zero-Plugin Bengali Solar Calendar**: Built-in `kornika_bengali_date()` using `wp_date()` (West Bengal calendar standard).

@@ -10,7 +10,6 @@ Expected category slugs used by `front-page.php` and `inc/nav-fallback.php`:
 - `bhraman` (ভ্রমণ) — Travelogues & `ভ্রমণের ডাকটিকিট`
 - `sankhya` (সংখ্যা) — Magazine issues
 - `dharabahik` (ধারাবাহিক) — Serialized fiction
-- `khela` (খেলা) — Games & puzzles
 - `pathaker-kalam` (পাঠকের কলম) — Reader letters & columns
 
 ## 2. Pages (`wp_posts` where `post_type = 'page'`)

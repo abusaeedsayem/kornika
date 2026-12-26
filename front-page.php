@@ -235,7 +235,7 @@ foreach ( $section_keys as $section_id ) {
 								$placeholders = array(
 									array( 'cat' => 'kobita',    'name' => 'কবিতা',    'title' => 'হিমেল পাতার গান ও সন্ধ্যার স্মৃতি', 'author' => 'নন্দিনী দাশগুপ্ত' ),
 									array( 'cat' => 'prabandha', 'name' => 'প্রবন্ধ',   'title' => 'আধুনিক বাংলা কবিতার রূপান্তর ও সমাজ ভাবনা', 'author' => 'অধ্যাপক শমীক বন্দ্যোপাধ্যায়' ),
-									array( 'cat' => 'bhraman',   'name' => 'ভ্রমণ',     'title' => 'দার্জিলিংয়ের পাইন বনে মেঘের খেলা', 'author' => 'রাহুল সেনগুপ্ত' ),
+									array( 'cat' => 'bhraman',   'name' => 'ভ্রমণ',     'title' => 'দার্জিলিংয়ের পাইন বনে মেঘের ছায়া', 'author' => 'রাহুল সেনগুপ্ত' ),
 									array( 'cat' => 'dharabahik','name' => 'ধারাবাহিক', 'title' => 'নীল পদ্মের খোঁজে — পর্ব ৭', 'author' => 'সুমনা রায়' ),
 								);
 								foreach ( $placeholders as $pl ) :
@@ -979,8 +979,8 @@ foreach ( $section_keys as $section_id ) {
 										ধাঁধা
 									</div>
 									<div>
-										<span class="tag tag--red" style="font-size:0.65rem;padding:0.15rem 0.5rem;margin-bottom:0.3rem;">মজার খেলা</span>
-										<h4 class="card__title" style="font-size:1rem;margin-bottom:0.3rem;"><a href="#">বুদ্ধির খেলা ও ছোটদের পাঁচালী</a></h4>
+										<span class="tag tag--red" style="font-size:0.65rem;padding:0.15rem 0.5rem;margin-bottom:0.3rem;">মজার ছড়া</span>
+										<h4 class="card__title" style="font-size:1rem;margin-bottom:0.3rem;"><a href="#">ছন্দে ছন্দে ছোটদের ছড়া</a></h4>
 										<div class="card__meta" style="border:none;padding:0;font-size:0.75rem;"><span>সৌরভ চ্যাটার্জী</span></div>
 									</div>
 								</article>
@@ -1414,40 +1414,6 @@ foreach ( $section_keys as $section_id ) {
 								</article>
 							<?php endforeach; ?>
 						<?php endif; ?>
-					</div>
-
-				</div>
-			</section>
-			<?php
-			break;
-
-		/* ═══════════════════════════════════════════════════════
-		   15. আজকের খেলা (Placeholder block)
-		   ═══════════════════════════════════════════════════════ */
-		case 'ajker_khela':
-			$kicker  = $get_kicker( 'ajker_khela', 'বুদ্ধি ও বিনোদন' );
-			$heading = $get_heading( 'ajker_khela', 'আজকের খেলা' );
-			?>
-			<section class="site-section" aria-label="<?php echo esc_attr( $heading ); ?>">
-				<div class="site-container">
-
-					<div class="section-header">
-						<div class="section-header__group">
-							<?php if ( $kicker ) : ?>
-								<span class="section-header__kicker"><?php echo esc_html( $kicker ); ?></span>
-							<?php endif; ?>
-							<h2 class="section-header__title"><?php echo esc_html( $heading ); ?></h2>
-						</div>
-					</div>
-
-					<div class="khela-teaser">
-						<div style="font-size:3rem;margin-bottom:0.75rem;" aria-hidden="true">🧩 🎲 ✍️</div>
-						<h3 style="font-family:var(--font-heading);font-weight:800;font-size:1.6rem;color:var(--color-navy);margin-bottom:0.5rem;">
-							<?php esc_html_e( 'শব্দছক, সাহিত্য কুইজ ও ধাঁধা', 'kornika' ); ?>
-						</h3>
-						<p style="font-size:1.05rem;color:var(--color-ink2);max-width:48ch;margin-inline:auto;line-height:1.7;">
-							<?php esc_html_e( 'আজকের খেলা বিভাগটি শীঘ্রই যুক্ত হচ্ছে। এখানে পাঠকেরা পাবেন বুদ্ধির খোরাক, বাংলা শব্দছক ও আকর্ষণীয় সাহিত্য প্রতিযোগিতা।', 'kornika' ); ?>
-						</p>
 					</div>
 
 				</div>

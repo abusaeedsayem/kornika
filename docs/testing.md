@@ -26,7 +26,7 @@ file screenshot.png
   - `2026-11-29` -> `১৪ অগ্রহায়ণ ১৪৩৩` (রবিবার)
 
 ## 3. Critical User Journeys & Visual Checks
-1. **Empty Categories**: Load `front-page.php` on a fresh WordPress install with 0 posts; confirm all 14 sections + games placeholder render Bengali fallback cards cleanly without PHP notices.
+1. **Empty Categories**: Load `front-page.php` on a fresh WordPress install with 0 posts; confirm all 14 sections render Bengali fallback cards cleanly without PHP notices.
 2. **আজকের পাতা Tabs**: Click `কবিতা`, `গল্প`, `প্রবন্ধ`, `ভ্রমণ`, `ধারাবাহিক`, and `সব`; confirm active state and filtered items update.
 3. **গল্পের পাতা Scroll**: Click `‹` and `›` arrows; confirm smooth horizontal scroll.
 4. **No-Sidebar Reading Pages**: Open a single post (`single.php`), `/terms` (`page-terms.php`), and `/privacy-policy` (`page-privacy-policy.php`); confirm centered `720px` layout and zero `<aside class="sidebar">`.

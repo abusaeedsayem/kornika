@@ -1853,16 +1853,6 @@ ul, ol {
   margin-bottom: 0.75rem;
 }
 
-/* Section 15: আজকের খেলা (Teaser) */
-.khela-teaser {
-  background: var(--color-peach-light);
-  border: var(--card-border);
-  border-radius: var(--card-radius);
-  box-shadow: var(--card-shadow);
-  padding: 3rem 2rem;
-  text-align: center;
-}
-
 /* =========================================================
    ACCESSIBILITY & FOCUS
    ========================================================= */

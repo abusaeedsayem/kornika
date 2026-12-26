@@ -46,7 +46,6 @@
 							<li><a href="<?php echo esc_url( home_url( '/category/prabandha' ) ); ?>"><?php esc_html_e( 'প্রবন্ধ', 'kornika' ); ?></a></li>
 							<li><a href="<?php echo esc_url( home_url( '/category/bhraman' ) ); ?>"><?php esc_html_e( 'ভ্রমণ', 'kornika' ); ?></a></li>
 							<li><a href="<?php echo esc_url( home_url( '/category/dharabahik' ) ); ?>"><?php esc_html_e( 'ধারাবাহিক', 'kornika' ); ?></a></li>
-							<li><a href="<?php echo esc_url( home_url( '/category/khela' ) ); ?>"><?php esc_html_e( 'খেলা', 'kornika' ); ?></a></li>
 						</ul>
 						<?php
 					}

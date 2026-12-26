@@ -14,7 +14,6 @@ function kornika_fallback_nav() {
 		array( 'url' => home_url( '/category/bhraman' ),      'label' => 'ভ্রমণ' ),
 		array( 'url' => home_url( '/category/sankhya' ),      'label' => 'সংখ্যা' ),
 		array( 'url' => home_url( '/category/dharabahik' ),   'label' => 'ধারাবাহিক' ),
-		array( 'url' => home_url( '/category/khela' ),        'label' => 'খেলা' ),
 		array( 'url' => home_url( '/category/pathaker-kalam'),'label' => 'পাঠকের কলম' ),
 		array( 'url' => home_url( '/blog' ),                  'label' => 'সব বিভাগ' ),
 	);

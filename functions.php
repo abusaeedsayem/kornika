@@ -109,6 +109,7 @@ function kornika_enqueue_assets() {
 		KORNIKA_VERSION,
 		true
 	);
+
 	wp_localize_script( 'kornika-main', 'kornikaAjax', array(
 		'url'   => admin_url( 'admin-ajax.php' ),
 		'nonce' => wp_create_nonce( 'kornika_ajax' ),
@@ -285,12 +286,6 @@ function kornika_get_homepage_sections() {
 			'default_kicker'  => 'উদীয়মান প্রতিভা',
 			'default_heading' => 'নতুন কলম',
 		),
-		'ajker_khela' => array(
-			'title'           => __( '১৫. আজকের খেলা (প্লেসহোল্ডার)', 'kornika' ),
-			'default_show'    => true,
-			'default_kicker'  => 'বুদ্ধি ও বিনোদন',
-			'default_heading' => 'আজকের খেলা',
-		),
 	);
 }
 
@@ -438,7 +433,7 @@ function kornika_customizer( $wp_customize ) {
 	) );
 	$wp_customize->add_control( 'kornika_homepage_section_order', array(
 		'label'       => __( 'সেকশনগুলোর ক্রম (Section Order)', 'kornika' ),
-		'description' => __( 'কমা (,) দিয়ে আলাদা করে সেকশন সাজান: hero, ajker_pata, sompadoker_pochondo, dharabahik, golper_pata, sommanito_lekhok, kobitar_pata, bhuter_golpo, chotoder_pata, pathaker_chithi, newsletter, jene_rakhun, bhramaner_daktikit, notun_kolom, ajker_khela', 'kornika' ),
+		'description' => __( 'কমা (,) দিয়ে আলাদা করে সেকশন সাজান: hero, ajker_pata, sompadoker_pochondo, dharabahik, golper_pata, sommanito_lekhok, kobitar_pata, bhuter_golpo, chotoder_pata, pathaker_chithi, newsletter, jene_rakhun, bhramaner_daktikit, notun_kolom', 'kornika' ),
 		'section'     => 'kornika_homepage_sections',
 		'type'        => 'textarea',
 		'priority'    => 5,

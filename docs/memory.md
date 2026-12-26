@@ -11,6 +11,7 @@
 - **Underscore vs Hyphen Mapping**: Customizer IDs use underscores (`kornika_color_sky_light`), CSS vars use hyphens (`--color-sky-light`). Keep `customizer-preview.js` in sync.
 - **No-Sidebar Legal Pages**: Both `page-terms.php` and `page-privacy-policy.php` match `/terms` and `/privacy-policy` by WordPress slug and use `.single-post-wrap`.
 
+- **2026-12-25 (Phase 3)**: Manuscript submission form (`/submit`, private পাণ্ডুলিপি admin list, email notifications).
+
 ## Active / Open Items
 - `languages/` directory `.pot` file is not yet generated (`load_theme_textdomain` is non-fatal).
-- `আজকের খেলা` section is a placeholder awaiting Phase 3 implementation.
