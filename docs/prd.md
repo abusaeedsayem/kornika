@@ -11,7 +11,7 @@ Bengali online literary magazines often suffer from cluttered news-portal layout
 ## 3. Core User Stories
 1. As a **reader**, I want to see today's Bengali calendar date (West Bengal solar calendar) alongside the English date at the top of every page.
 2. As a **reader**, I want to filter "আজকের পাতা" by literary genre (`সব`, `কবিতা`, `গল্প`, `প্রবন্ধ`, `ভ্রমণ`, `ধারাবাহিক`) and browse stories smoothly.
-3. As a **reader**, I want a distraction-free, centered `720px` reading experience on single articles and legal pages (`ব্যবহারের শর্তাবলী`, `গোপনীয়তা নীতি`), with optional night mode and font-size controls.
+3. As a **reader**, I want a distraction-free, centered reading experience on single articles (`760px`, `.single-article-wrap`) and legal pages (`720px`, `.single-post-wrap`) (`ব্যবহারের শর্তাবলী`, `গোপনীয়তা নীতি`), with optional night mode and font-size controls.
 4. As an **editor**, I want to toggle any of the 15 homepage sections on/off, edit every kicker and heading, change the section order, and customize all 16 design color tokens directly from WordPress Customizer.
 5. As an **editor**, I want empty categories to display graceful Bengali placeholder content so the layout never breaks during initial setup.
 

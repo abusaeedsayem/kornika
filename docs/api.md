@@ -35,7 +35,8 @@
 
 ## 2. Newsletter Form
 - **Action URL**: Controlled by Customizer setting `kornika_newsletter_action`.
-- When empty, falls back to client-side confirmation alert; when configured, submits `POST` with `email` field to external newsletter provider.
+- When configured, submits `POST` with `email` field to the external newsletter provider.
+- When empty, the form posts to `admin-post.php` with action `kornika_subscribe` and a nonce (`kornika_subscribe_nonce`), and the templates display success/invalid/error status messages from the `?newsletter=` query parameter. Subscriber emails are held in the `kornika_newsletter_subscribers` option, listed on the Newsletter Subscribers admin page with CSV export (`kornika_export_subscribers`).
 
 ## 3. Customizer `postMessage` Bindings (`assets/js/customizer-preview.js`)
 - `kornika_color_*` -> updates CSS custom properties `--color-*` on `document.documentElement`.

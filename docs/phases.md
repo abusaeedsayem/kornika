@@ -19,7 +19,6 @@
 ## Phase 3: Interactive Games & Reader Engagement (Planned)
 - Build interactive Bengali crossword (শব্দছক) and literary quiz in the `আজকের খেলা` section
 - Add dedicated frontend submission form for "লেখা পাঠান" (`/submit`)
-- Connect newsletter form to external provider or WordPress subscriber table
 
 ## Phase 4: Production Polish & Distribution (Planned)
 - Add `languages/kornika.pot` translation template

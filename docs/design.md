@@ -30,4 +30,5 @@
 - **Cards (`.card`)**: `#ffffff` background, `2px solid var(--color-navy)` border, `1.5rem` border-radius (`--card-radius`), `4px 4px 0 var(--color-navy)` hard offset shadow; lifts `(-2px, -2px)` on hover.
 - **Section Headers**: Stacked `.section-header__group` with small uppercase red `.section-header__kicker` above `Anek Bangla` navy `.section-header__title`, separated by a `2px solid var(--color-navy)` bottom rule.
 - **Hero Panel (`.hero__panel`)**: Rounded `1.5rem` sky-blue radial gradient panel with red pill eyebrow, large navy headline, navy "গল্প পড়ুন →" pill, red "কবিতা পড়ুন" pill, and stacked illustration on mobile.
-- **Reading Layout (`.single-post-wrap`)**: Centered `720px` single column without sidebar for `single.php`, `page-terms.php`, `page-privacy-policy.php`, and `page-no-sidebar.php`.
+- **Article Reading Layout (`.single-article-wrap`)**: Centered `760px` single column without sidebar for `single.php`.
+- **Legal Page Layout (`.single-post-wrap`)**: Centered `720px` single column without sidebar for `page-terms.php`, `page-privacy-policy.php`, and `page-no-sidebar.php`.

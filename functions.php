@@ -830,6 +830,45 @@ function kornika_comment_form_defaults( $defaults ) {
 add_filter( 'comment_form_defaults', 'kornika_comment_form_defaults' );
 
 /* =========================================================
+   NEWSLETTER SUBSCRIBE HANDLER
+   ========================================================= */
+add_action( 'admin_post_kornika_subscribe', 'kornika_handle_subscribe' );
+add_action( 'admin_post_nopriv_kornika_subscribe', 'kornika_handle_subscribe' );
+
+function kornika_subscribe_redirect( $status ) {
+	$redirect = wp_get_referer() ? wp_get_referer() : home_url( '/' );
+	wp_safe_redirect( add_query_arg( 'newsletter', $status, $redirect ) );
+	exit;
+}
+
+function kornika_handle_subscribe() {
+	if ( ! isset( $_POST['kornika_subscribe_nonce'] ) || ! wp_verify_nonce( wp_unslash( $_POST['kornika_subscribe_nonce'] ), 'kornika_subscribe' ) ) {
+		kornika_subscribe_redirect( 'error' );
+	}
+
+	$email = isset( $_POST['email'] ) ? sanitize_email( wp_unslash( $_POST['email'] ) ) : '';
+	if ( ! is_email( $email ) ) {
+		kornika_subscribe_redirect( 'invalid' );
+	}
+
+	$subscribers = get_option( 'kornika_newsletter_subscribers', array() );
+	if ( ! is_array( $subscribers ) ) {
+		$subscribers = array();
+	}
+
+	$email    = strtolower( $email );
+	$existing = array_map( 'strtolower', array_map( 'strval', $subscribers ) );
+	if ( ! in_array( $email, $existing, true ) ) {
+		$subscribers[] = $email;
+		if ( ! update_option( 'kornika_newsletter_subscribers', $subscribers ) ) {
+			kornika_subscribe_redirect( 'error' );
+		}
+	}
+
+	kornika_subscribe_redirect( 'success' );
+}
+
+/* =========================================================
    NEWSLETTER SUBSCRIBERS ADMIN PAGE
    ========================================================= */
 add_action( 'admin_menu', 'kornika_newsletter_subscribers_menu' );
